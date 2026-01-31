@@ -1,0 +1,7 @@
+Adicione aqui as imagens do restaurante e dos pratos.
+Sugestões de nomes:
+- prato-1.jpg
+- ambiente-1.jpg
+- logo.png
+
+Dica: substitua as imagens do HTML por caminhos locais quando fizer upload das fotos.

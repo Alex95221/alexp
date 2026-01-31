@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rancho Caipira — Altamira, PA</title>
+  <meta name="description" content="Rancho Caipira — comida caseira e ambiente familiar em Altamira - PA.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Rancho Caipira — Altamira, PA">
+  <meta property="og:description" content="Comida caseira com sabor da região — Avenida Brigadeiro Eduardo Gomes, Altamira - PA">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1526318472351-c75fcf0707b1?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=6f5d2d7f6d07c8770d7b9d5e0d5b5f41">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div style="display:flex; align-items:center; gap:0.5rem;">
+        <img src="images/logo.svg" alt="Rancho Caipira logo" class="logo-img">
+        <h1 class="logo">Rancho Caipira</h1>
+      </div>
+      <nav class="nav" id="nav">
+        <a href="#home">Início</a>
+        <a href="#menu">Cardápio</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button id="nav-toggle" class="nav-toggle">☰</button>
+    </div>
+  </header>
+
+  <section id="home" class="hero" style="background-image: url('https://images.unsplash.com/photo-1526318472351-c75fcf0707b1?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=6f5d2d7f6d07c8770d7b9d5e0d5b5f41');">
+    <div class="overlay">
+      <div class="container hero-content">
+        <h2>Comida caseira com sabor da região</h2>
+        <p>Rancho Caipira — Avenida Brigadeiro Eduardo Gomes, Altamira - PA</p>
+        <div class="hero-actions">
+          <a class="btn" href="tel:+5593991234567">Ligue para reservar</a>
+          <a class="btn" href="#contato">Reservar online</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="sobre" class="about">
+      <h3>Sobre nós</h3>
+      <p>O Rancho Caipira oferece pratos tradicionais com ingredientes locais e ambiente acolhedor. Aberto todos os dias para almoço e jantar.</p>
+      <ul class="info">
+        <li><strong>Endereço:</strong> Avenida Brigadeiro Eduardo Gomes, Altamira - PA</li>
+        <li><strong>Telefone:</strong> <a href="tel:+5593991234567">(93) 99123-4567</a></li>
+        <li><strong>Horário:</strong> Seg–Dom 11:00–22:00</li>
+      </ul>
+    </section>
+
+    <section id="menu" class="menu">
+      <h3>Cardápio em destaque</h3>
+      <div class="cards">
+        <article class="card">
+          <h4>Galinha Caipira</h4>
+          <p>Com arroz, farofa e salada.</p>
+          <div class="price">R$ 25,00</div>
+        </article>
+        <article class="card">
+          <h4>Arroz Carreteiro</h4>
+          <p>Receita tradicional com carnes selecionadas.</p>
+          <div class="price">R$ 30,00</div>
+        </article>
+        <article class="card">
+          <h4>Feijoada</h4>
+          <p>Feijoada completa aos fins de semana.</p>
+          <div class="price">R$ 35,00</div>
+        </article>
+        <article class="card">
+          <h4>Bolo de Milho</h4>
+          <p>Feito na casa, servido quente.</p>
+          <div class="price">R$ 8,00</div>
+        </article>
+        <article class="card">
+          <h4>Picanha Grelhada</h4>
+          <p>Acompanhada de batatas e vinagrete.</p>
+          <div class="price">R$ 50,00</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="galeria" class="gallery">
+      <h3>Galeria</h3>
+      <div class="grid">
+        <img src="images/prato-1.svg" alt="Prato 1">
+        <img src="images/ambiente-1.svg" alt="Ambiente">
+        <img src="images/prato-2.svg" alt="Prato 2">
+      </div>
+    </section>
+
+    <section id="contato" class="contact">
+      <h3>Contato & Reservas</h3>
+      <p>Preencha o formulário abaixo ou ligue para nós.</p>
+      <form id="contactForm" name="contact" method="POST" data-netlify="true" action="https://formspree.io/f/PLACEHOLDER">
+        <input type="hidden" name="form-name" value="contact">
+        <label>Nome<br><input type="text" name="name" required></label>
+        <label>Telefone<br><input type="tel" name="phone"></label>
+        <label>Email<br><input type="email" name="email" required></label>
+        <label>Mensagem / Reserva (data/hora)<br><textarea name="message" rows="4" required></textarea></label>
+        <button type="submit" class="btn">Enviar mensagem</button>
+      </form>
+      <p class="form-note">Dica: para envio automático, substitua <code>PLACEHOLDER</code> na ação com sua endpoint do Formspree ou ative Netlify Forms (veja README).</p>
+
+      <div class="map">
+        <h4>Localização</h4>
+        <iframe src="https://www.google.com/maps?q=Altamira%20PA&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; Rancho Caipira — Altamira, PA</p>
+      <p>Seg–Dom 11:00–22:00 | <a href="tel:+5593991234567">(93) 99123-4567</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

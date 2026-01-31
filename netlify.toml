@@ -1,0 +1,8 @@
+[build]
+  publish = "rancho-caipira"
+  command = ""
+
+[context.production.environment]
+  # Adicione variáveis de ambiente aqui se necessário
+
+# Observação: para usar Netlify Forms, o formulário no HTML já contém data-netlify="true" e será detectado automaticamente.
